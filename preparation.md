@@ -38,6 +38,12 @@ https://www.mattersimkit.com/docs-cn/ml/deepmd-mace
 
 用之前先加载环境 使用命令 conda activate msk
 
+### 取poscar
+
+https://next-gen.materialsproject.org/materials
+
+可以用邮箱登录这个网站，下载poscar
+
 ### 集群使用的建议
 
 别把家目录弄得很乱，好好归纳一下
