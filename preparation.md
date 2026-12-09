@@ -48,7 +48,7 @@ https://next-gen.materialsproject.org/materials
 
 别把家目录弄得很乱，好好归纳一下
 
-tab键可以自动补齐，比如你目录里有acdfgh,你输a按tab就补齐了。多个a开头的，属到他们不同的那一位，再tab补齐就行。
+tab键可以自动补齐，比如你目录里有acdfgh,你输a按tab就补齐了。多个a开头的，输到他们不同的那一位，再tab补齐就行。
 
 ### 集群教程使用
 
